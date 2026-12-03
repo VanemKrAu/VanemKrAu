@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="316" viewBox="0 0 588 316" role="img" aria-label="blind-watermark-app">
+  <defs>
+    
+    <linearGradient id="wm-dark-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#343a49"/>
+      <stop offset="100%" stop-color="#1e222c"/>
+    </linearGradient>
+    <radialGradient id="wm-dark-glow" cx="0.18" cy="0.0" r="0.75">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="wm-dark-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#ffffff" fill-opacity="0.04"/>
+    </pattern>
+    <clipPath id="wm-dark-clip">
+      <rect width="588" height="316" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#wm-dark-clip)">
+    <rect width="588" height="316" fill="#13161e"/>
+    <rect width="588" height="316" fill="url(#wm-dark-glow)"/>
+    <rect x="32" y="0" width="56" height="3" fill="#e6642e"/>
+
+    <!-- Top Metadata Row -->
+    <text x="32" y="38" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8" fill="#5d6472">
+      <tspan fill="#e6642e">02</tspan>  //  IMAGE FORENSICS
+    </text>
+    <g transform="translate(432, 21)">
+      <rect width="124" height="24" rx="6" fill="#191d27" stroke="#20242f" stroke-width="1"/>
+      <text x="62" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#959ca9">OFFLINE · ONNX</text>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="32" y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6" fill="#f2efe9">blind-watermark-app</text>
+    <text x="32" y="114" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" fill="#959ca9">离线图片盲水印安卓 App · 嵌入免原图即可精准提取</text>
+    <text x="32" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" fill="#959ca9">DWT-DCT-SVD + WAM 双引擎 · 零参数自动识别</text>
+
+    <!-- Embedded Pipeline Diagram Box (524 x 88) -->
+    <g transform="translate(32, 160)" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', ui-monospace, Consolas, monospace">
+      <rect width="524" height="88" rx="8" fill="#191d27" stroke="#20242f" stroke-width="1"/>
+      <text x="16" y="22" font-size="10" letter-spacing="1.4" fill="#5d6472">SIGNAL PIPELINE // ZERO-ORIGINAL EXTRACTION</text>
+
+      <!-- Node 1: INPUT -->
+      <rect x="16" y="36" width="96" height="36" rx="6" fill="#13161e" stroke="#20242f" stroke-width="1"/>
+      <text x="64" y="58" text-anchor="middle" font-size="11" fill="#959ca9">IMAGE</text>
+
+      <line x1="112" y1="54" x2="142" y2="54" stroke="#343a49" stroke-width="1.2"/>
+      <polygon points="142,51 148,54 142,57" fill="#343a49"/>
+
+      <!-- Node 2: DWT-DCT-SVD -->
+      <rect x="148" y="36" width="128" height="36" rx="6" fill="#13161e" stroke="#20242f" stroke-width="1"/>
+      <text x="212" y="58" text-anchor="middle" font-size="11" fill="#f2efe9">DWT-DCT-SVD</text>
+
+      <line x1="276" y1="54" x2="306" y2="54" stroke="#343a49" stroke-width="1.2"/>
+      <polygon points="306,51 312,54 306,57" fill="#343a49"/>
+
+      <!-- Node 3: WAM / FFI -->
+      <rect x="312" y="36" width="102" height="36" rx="6" fill="#13161e" stroke="#e6642e" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="363" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#e6642e">WAM + FFI</text>
+
+      <line x1="414" y1="54" x2="438" y2="54" stroke="#e6642e" stroke-width="1.2"/>
+      <polygon points="438,51 444,54 438,57" fill="#e6642e"/>
+
+      <!-- Node 4: MARK -->
+      <rect x="444" y="36" width="64" height="36" rx="6" fill="rgba(230,100,46,0.14)" stroke="#e6642e" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="476" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#e6642e">MARK</text>
+    </g>
+
+    <!-- Footer Tags & Stars -->
+    <g transform="translate(32, 266)" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="11.5">
+      <rect width="74" height="26" rx="6" fill="#191d27" stroke="#20242f" stroke-width="1"/>
+      <text x="37" y="17" text-anchor="middle" fill="#959ca9">Flutter</text>
+
+      <g transform="translate(82, 0)">
+        <rect width="54" height="26" rx="6" fill="#191d27" stroke="#20242f" stroke-width="1"/>
+        <text x="27" y="17" text-anchor="middle" fill="#959ca9">Dart</text>
+      </g>
+
+      <g transform="translate(144, 0)">
+        <rect width="76" height="26" rx="6" fill="#191d27" stroke="#20242f" stroke-width="1"/>
+        <text x="38" y="17" text-anchor="middle" fill="#959ca9">C++ FFI</text>
+      </g>
+
+      <g transform="translate(228, 0)">
+        <rect width="60" height="26" rx="6" fill="#191d27" stroke="#20242f" stroke-width="1"/>
+        <text x="30" y="17" text-anchor="middle" fill="#959ca9">ONNX</text>
+      </g>
+    </g>
+
+    <text x="556" y="284" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#5d6472">★ 3  <tspan fill="#e6642e">↗</tspan></text>
+  </g>
+  <rect x="0.5" y="0.5" width="587" height="315" rx="12" fill="none" stroke="url(#wm-dark-edge)" stroke-width="1"/>
+</svg>
