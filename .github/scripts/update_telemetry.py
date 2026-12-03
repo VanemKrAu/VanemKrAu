@@ -72,6 +72,12 @@ def main():
         for theme in ("dark", "light"):
             with open(os.path.join(generate_assets.OUT_DIR, f"hero-{theme}.svg"), "w", encoding="utf-8") as f:
                 f.write(generate_assets.build_hero(theme))
+            with open(os.path.join(generate_assets.OUT_DIR, f"card-calc-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_project_calc(theme, stats["calc_stars"]))
+            with open(os.path.join(generate_assets.OUT_DIR, f"card-watermark-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_project_watermark(theme, stats["wm_stars"]))
+            with open(os.path.join(generate_assets.OUT_DIR, f"stats-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_stats_strip(theme, stats))
             with open(os.path.join(generate_assets.OUT_DIR, f"lang-bar-{theme}.svg"), "w", encoding="utf-8") as f:
                 f.write(generate_assets.build_lang_bar(theme, stats["languages"]))
             with open(os.path.join(generate_assets.OUT_DIR, f"contrib-{theme}.svg"), "w", encoding="utf-8") as f:

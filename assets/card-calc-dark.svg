@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="212" viewBox="0 0 680 212" role="img" aria-label="Ace-Racer-Calc">
+  <defs>
+    <clipPath id="calc-clip-dark">
+      <rect width="680" height="212" rx="14"/>
+    </clipPath>
+    <clipPath id="calc-left-dark">
+      <rect x="0" y="0" width="188" height="212"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#calc-clip-dark)">
+    <!-- Left Rich Brand Art Block -->
+    <g clip-path="url(#calc-left-dark)">
+      <rect x="0" y="0" width="188" height="212" fill="#2F6BFF"/>
+      <!-- Diagonal flat geometric speed bands -->
+      <polygon points="-20,212 96,0 148,0 32,212" fill="#2353CC"/>
+      <polygon points="88,212 188,28 188,120 138,212" fill="#193B94"/>
+
+      <!-- Dual-Track Animated Chevrons -->
+      <g transform="translate(36, 62)" fill="#FFFFFF">
+        <polygon points="0,0 26,0 50,44 26,88 0,88 24,44"/>
+        <polygon points="36,0 62,0 86,44 62,88 36,88 60,44" opacity="0.6">
+          <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.4s" repeatCount="indefinite"/>
+        </polygon>
+        <polygon points="72,0 98,0 122,44 98,88 72,88 96,44" opacity="0.3">
+          <animate attributeName="opacity" values="0.2;0.75;0.2" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+        </polygon>
+      </g>
+
+      <!-- Clean flat corner badge -->
+      <rect x="20" y="20" width="54" height="24" rx="6" fill="#193B94"/>
+      <text x="47" y="36" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">WEB</text>
+    </g>
+
+    <!-- Right Flat Matte Surface -->
+    <rect x="188" y="0" width="492" height="212" fill="#161B22"/>
+
+    <!-- Title & Stars -->
+    <text x="218" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800" letter-spacing="-0.8" fill="#F0F6FC">Ace-Racer-Calc</text>
+    <g transform="translate(588, 28)">
+      <rect width="66" height="32" rx="8" fill="#222936"/>
+      <text x="33" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#2F6BFF">★ 3</text>
+    </g>
+
+    <!-- Two crisp readable lines -->
+    <text x="218" y="92" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="500" fill="#F0F6FC">《王牌竞速》双轨大招能量与芯片测算网站</text>
+    <text x="218" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" fill="#9CA6B2">首发一大与无限循环并行 · 六种氮气与赋能模拟</text>
+
+    <!-- Bottom Flat Elements: Action Pill + Stack Pills + Flat Energy Bars -->
+    <g transform="translate(218, 148)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="600">
+      <rect width="176" height="38" rx="8" fill="#2F6BFF"/>
+      <text x="88" y="24.5" text-anchor="middle" fill="#FFFFFF">aceracercalc.top</text>
+
+      <g transform="translate(186, 0)">
+        <rect width="114" height="38" rx="8" fill="#222936"/>
+        <text x="57" y="24.5" text-anchor="middle" fill="#F0F6FC">JavaScript</text>
+      </g>
+
+      <!-- Mini flat energy step bars -->
+      <g transform="translate(362, 6)">
+        <rect x="0" y="18" width="10" height="10" rx="2" fill="#222936"/>
+        <rect x="14" y="14" width="10" height="14" rx="2" fill="#222936"/>
+        <rect x="28" y="9" width="10" height="19" rx="2" fill="#2F6BFF" opacity="0.55"/>
+        <rect x="42" y="4" width="10" height="24" rx="2" fill="#2F6BFF" opacity="0.8"/>
+        <rect x="56" y="0" width="10" height="28" rx="2" fill="#2F6BFF"/>
+      </g>
+    </g>
+  </g>
+</svg>
