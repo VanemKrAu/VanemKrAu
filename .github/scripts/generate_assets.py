@@ -264,77 +264,52 @@ def build_project_watermark(theme: str, stars: int) -> str:
 '''
 
 
+OFFICIAL_PATHS = {
+    "JavaScript": "M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z",
+    "HTML5": "M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z",
+    "Flutter": "M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z",
+    "Dart": "M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z",
+    "C++20": "M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z",
+    "Python": "M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z",
+    "WebGPU": "m0 4.784 8.652 14.432 8.652-14.432zm22.032.145L20.07 8.202H24L22.032 4.93zm-4.46 0-4.192 6.993h8.384zm2.498 3.575 1.962 3.273L24 8.504zm-6.69 3.72 4.192 6.992 4.192-6.992z",
+    "FFmpeg": "M21.72 17.91V6.5l-.53-.49L9.05 18.52l-1.29-.06L24 1.53l-.33-.95-11.93 1-5.75 6.6v-.23l4.7-5.39-1.38-.77-9.11.77v2.85l1.91.46v.01l.19-.01-.56.66v10.6c.609-.126 1.22-.241 1.83-.36L14.12 5.22l.83-.04L0 21.44l9.67.82 1.35-.77 6.82-6.74v2.15l-5.72 5.57 11.26.95.35-.94v-3.16l-3.29-.18c.434-.403.858-.816 1.28-1.23z",
+}
+
+
 def build_stack_badges(theme: str) -> str:
     """
     8 flat, borderless tech-stack icon badges in a 4x2 grid (680 x 124).
-    Each tile: 161 x 56 (12px gap -> 4*161 + 3*12 = 680), matching the 4-tile stats grid above/below!
-    Custom flat vector glyph on left + bold 17px label on right.
+    Uses verified Simple Icons official 24x24 SVG paths.
     """
     t = THEMES[theme]
-    # (name, icon_bg, glyph_svg_in_28x28)
     items = [
-        (
-            "JavaScript",
-            t["brand"],
-            f'<text x="14" y="20" text-anchor="middle" font-family="{FONT_SANS}" font-size="13" font-weight="800" fill="{t["brand_ink"]}">JS</text>',
-        ),
-        (
-            "HTML5",
-            t["pill"],
-            f'<polygon points="6,5 22,5 20.5,20 14,23 7.5,20" fill="{t["ink"]}"/>'
-            f'<polygon points="10,9 18,9 17.5,13 12,13 12.2,16 17.2,16 16.8,19 14,20 11.2,19" fill="{t["pill"]}"/>',
-        ),
-        (
-            "Flutter",
-            t["brand"],
-            f'<polygon points="15,4 6,13 9,16 21,4" fill="{t["brand_ink"]}"/>'
-            f'<polygon points="15,13 10.5,17.5 15,22 21,22 16.5,17.5 21,13" fill="{t["brand_ink"]}" opacity="0.75"/>',
-        ),
-        (
-            "Dart",
-            t["pill"],
-            f'<polygon points="7,8 17,4 24,11 24,22 14,22 7,15" fill="{t["ink"]}"/>'
-            f'<polygon points="7,8 17,4 17,15" fill="{t["brand"]}"/>',
-        ),
-        (
-            "C++20",
-            t["pill"],
-            f'<polygon points="14,3 23.5,8.5 23.5,19.5 14,25 4.5,19.5 4.5,8.5" fill="{t["ink"]}"/>'
-            f'<text x="14" y="17.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="9.5" font-weight="800" fill="{t["pill"]}">C++</text>',
-        ),
-        (
-            "Python",
-            t["brand"],
-            f'<rect x="6" y="5" width="11" height="9" rx="3" fill="{t["brand_ink"]}"/>'
-            f'<rect x="11" y="14" width="11" height="9" rx="3" fill="{t["brand_ink"]}" opacity="0.65"/>',
-        ),
-        (
-            "Direct3D",
-            t["pill"],
-            f'<polygon points="14,4 23,9 14,14 5,9" fill="{t["brand"]}"/>'
-            f'<polygon points="5,11 13,15.5 13,24 5,19.5" fill="{t["ink"]}" opacity="0.8"/>'
-            f'<polygon points="23,11 15,15.5 15,24 23,19.5" fill="{t["ink"]}" opacity="0.45"/>',
-        ),
-        (
-            "FFmpeg",
-            t["pill"],
-            f'<polyline points="5,20 11,8 17,20 23,8" fill="none" stroke="{t["brand"]}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
-        ),
+        ("JavaScript", t["brand"], t["brand_ink"]),
+        ("HTML5", t["pill"], t["ink"]),
+        ("Flutter", t["brand"], t["brand_ink"]),
+        ("Dart", t["pill"], t["ink"]),
+        ("C++20", t["pill"], t["ink"]),
+        ("Python", t["brand"], t["brand_ink"]),
+        ("WebGPU", t["pill"], t["ink"]),
+        ("FFmpeg", t["pill"], t["brand"]),
     ]
 
     w, h, gap = 161, 56, 12
     tiles = []
-    for idx, (label, icon_bg, glyph) in enumerate(items):
+    for idx, (label, icon_bg, icon_fg) in enumerate(items):
         col = idx % 4
         row = idx // 4
         x = col * (w + gap)
         y = row * (h + gap)
+        d = OFFICIAL_PATHS[label]
+        # Scale 24x24 official icon to 18x18 centered inside 28x28 rounded container (offset 5,5; scale 0.75)
         tiles.append(
             f'<g transform="translate({x}, {y})">'
             f'<rect width="{w}" height="{h}" rx="12" fill="{t["surface"]}"/>'
             f'<g transform="translate(12, 14)">'
             f'<rect width="28" height="28" rx="7" fill="{icon_bg}"/>'
-            f'{glyph}'
+            f'<g transform="translate(5, 5) scale(0.75)">'
+            f'<path d="{d}" fill="{icon_fg}"/>'
+            f'</g>'
             f'</g>'
             f'<text x="50" y="34" font-family="{FONT_SANS}" font-size="17" font-weight="700" fill="{t["ink"]}">{esc(label)}</text>'
             f'</g>'
@@ -421,7 +396,8 @@ def build_lang_panel(theme: str, langs: list) -> str:
 
 def build_contrib_panel(theme: str, weeks: list, date_start: str, date_end: str) -> str:
     """
-    Pure flat borderless 20-week contribution card (680 x 292).
+    Pure flat borderless 20-week contribution card (680 x 332).
+    High-contrast date range, clear Less/More legend, and bottom unit caption.
     """
     t = THEMES[theme]
     recent = weeks[-20:]
@@ -445,15 +421,18 @@ def build_contrib_panel(theme: str, weeks: list, date_start: str, date_end: str)
 
     legend = []
     for lvl in range(5):
-        lx = 576 + lvl * 16
-        legend.append(f'<rect x="{lx}" y="26" width="12" height="12" rx="3" fill="{t["heat"][lvl]}"/>')
+        lx = 548 + lvl * 17
+        legend.append(f'<rect x="{lx}" y="26" width="13" height="13" rx="3" fill="{t["heat"][lvl]}"/>')
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="304" viewBox="0 0 680 304" role="img" aria-label="20-week contribution matrix">
-  <rect width="680" height="304" rx="14" fill="{t['surface']}"/>
-  <text x="24" y="38" font-family="{FONT_SANS}" font-size="19" font-weight="700" fill="{t['ink']}">近 20 周贡献</text>
-  <text x="156" y="38" font-family="{FONT_SANS}" font-size="15" font-weight="500" fill="{t['ink_muted']}">{esc(date_start)} — {esc(date_end)}</text>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="332" viewBox="0 0 680 332" role="img" aria-label="20-week contribution matrix">
+  <rect width="680" height="332" rx="14" fill="{t['surface']}"/>
+  <text x="24" y="39" font-family="{FONT_SANS}" font-size="20" font-weight="700" fill="{t['ink']}">近 20 周贡献</text>
+  <text x="162" y="39" font-family="{FONT_SANS}" font-size="15.5" font-weight="500" fill="{t['ink_sub']}">{esc(date_start)} 至 {esc(date_end)}</text>
+  <text x="538" y="37" text-anchor="end" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['ink_sub']}">少</text>
   {''.join(legend)}
+  <text x="656" y="37" text-anchor="end" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['ink_sub']}">多</text>
   {''.join(cells)}
+  <text x="24" y="310" font-family="{FONT_SANS}" font-size="14.5" font-weight="500" fill="{t['ink_sub']}">每格代表 1 天 · 从左至右按周排列，颜色越深当日贡献越多</text>
 </svg>
 '''
 
