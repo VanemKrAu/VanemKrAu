@@ -71,19 +71,16 @@ def main():
         stats = generate_assets.parse_stats(tmp_json)
         for theme in ("dark", "light"):
             with open(os.path.join(generate_assets.OUT_DIR, f"hero-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_hero(theme, stats))
-            with open(os.path.join(generate_assets.OUT_DIR, f"card-calc-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_featured_calc(theme, stats["calc_stars"]))
-            with open(os.path.join(generate_assets.OUT_DIR, f"card-watermark-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_featured_watermark(theme, stats["wm_stars"]))
-            with open(os.path.join(generate_assets.OUT_DIR, f"telemetry-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_telemetry(theme, stats))
-            with open(os.path.join(generate_assets.OUT_DIR, f"stack-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_stack(theme))
+                f.write(generate_assets.build_hero(theme))
+            with open(os.path.join(generate_assets.OUT_DIR, f"lang-bar-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_lang_bar(theme, stats["languages"]))
+            with open(os.path.join(generate_assets.OUT_DIR, f"contrib-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_contrib_grid(theme, stats["weeks"]))
+        generate_assets.update_readme_telemetry(stats)
     finally:
         if os.path.exists(tmp_json):
             os.remove(tmp_json)
-    print("Telemetry SVGs updated cleanly.")
+    print("Telemetry SVGs and README updated cleanly.")
 
 
 if __name__ == "__main__":
