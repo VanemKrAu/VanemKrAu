@@ -25,21 +25,21 @@
       </g>
 
       <rect x="20" y="20" width="54" height="24" rx="6" fill="#193B94"/>
-      <text x="47" y="36" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">WEB</text>
+      <text x="47" y="36" text-anchor="middle" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">WEB</text>
     </g>
 
     <rect x="188" y="0" width="492" height="212" fill="#161B22"/>
 
-    <text x="218" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="800" letter-spacing="-0.8" fill="#F0F6FC">Ace-Racer-Calc</text>
+    <text x="218" y="54" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.8" fill="#F0F6FC">Ace-Racer-Calc</text>
     <g transform="translate(588, 28)">
       <rect width="66" height="32" rx="8" fill="#222936"/>
-      <text x="33" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#2F6BFF">★ 3</text>
+      <text x="33" y="21.5" text-anchor="middle" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#2F6BFF">★ 3</text>
     </g>
 
-    <text x="218" y="92" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="500" fill="#F0F6FC">《王牌竞速》双轨大招能量与芯片测算网站</text>
-    <text x="218" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" fill="#9CA6B2">首发一大与无限循环并行 · 六种氮气与赋能模拟</text>
+    <text x="218" y="92" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="19.5" font-weight="500" fill="#F0F6FC">《王牌竞速》双轨大招能量与芯片测算网站</text>
+    <text x="218" y="122" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#9CA6B2">首发一大与无限循环并行 · 六种氮气与赋能模拟</text>
 
-    <g transform="translate(218, 148)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="600">
+    <g transform="translate(218, 148)" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">
       <rect width="176" height="38" rx="8" fill="#2F6BFF"/>
       <text x="88" y="24.5" text-anchor="middle" fill="#FFFFFF">aceracercalc.top</text>
 

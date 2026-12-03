@@ -9,12 +9,12 @@
     <rect x="0" y="0" width="416" height="300" fill="#F3F5F8"/>
     <rect x="416" y="0" width="264" height="300" fill="#2558E6"/>
 
-    <text x="34" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="58" font-weight="800" letter-spacing="-2.4" fill="#14181F">VanemKrAu</text>
+    <text x="34" y="96" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.4" fill="#14181F">VanemKrAu</text>
     <rect x="36" y="118" width="54" height="6" fill="#2558E6"/>
-    <text x="34" y="164" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#14181F">做自己能完全掌控的软件</text>
-    <text x="34" y="198" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="500" fill="#4E5764">Web Telemetry · Image Forensics · Desktop</text>
+    <text x="34" y="164" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#14181F">做自己能完全掌控的软件</text>
+    <text x="34" y="198" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="500" fill="#4E5764">Web Telemetry · Image Forensics · Desktop</text>
 
-    <g transform="translate(34, 228)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="600">
+    <g transform="translate(34, 228)" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" font-weight="600">
       <rect width="146" height="34" rx="8" fill="#E2E7F0"/>
       <text x="73" y="22.5" text-anchor="middle" fill="#14181F">aceracercalc.top</text>
 

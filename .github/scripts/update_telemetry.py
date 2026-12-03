@@ -84,7 +84,7 @@ def main():
                 f.write(generate_assets.build_lang_panel(theme, stats["languages"]))
             with open(os.path.join(generate_assets.OUT_DIR, f"contrib-{theme}.svg"), "w", encoding="utf-8") as f:
                 f.write(generate_assets.build_contrib_panel(theme, stats["weeks"], stats["date_start"], stats["date_end"]))
-        generate_assets.update_readme_telemetry()
+        generate_assets.update_readme_telemetry(stats)
     finally:
         if os.path.exists(tmp_json):
             os.remove(tmp_json)

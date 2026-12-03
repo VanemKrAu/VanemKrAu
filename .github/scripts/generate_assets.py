@@ -42,7 +42,7 @@ THEMES = {
     },
 }
 
-FONT_SANS = "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+FONT_SANS = "Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif"
 
 
 def esc(s: str) -> str:
@@ -475,7 +475,7 @@ def parse_stats(json_path: str) -> dict:
     }
 
 
-def update_readme_telemetry():
+def update_readme_telemetry(stats: dict):
     if not os.path.exists(README_PATH):
         return
     with open(README_PATH, "r", encoding="utf-8") as f:
@@ -503,7 +503,8 @@ def update_readme_telemetry():
         "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/contrib-light.svg\">\n"
         "    <img alt=\"近 20 周贡献方阵\" src=\"./assets/contrib-dark.svg\" width=\"680\">\n"
         "  </picture>\n"
-        "</p>\n"
+        "</p>\n\n"
+        f"<p align=\"center\"><sub>近 20 周贡献（{stats['date_start']} 至 {stats['date_end']}）· 每格代表 1 天，颜色越深当日贡献越多</sub></p>\n"
         "<!-- TELEMETRY:END -->"
     )
 
@@ -535,7 +536,7 @@ def main():
             f.write(build_lang_panel(theme, stats["languages"]))
         with open(os.path.join(OUT_DIR, f"contrib-{theme}.svg"), "w", encoding="utf-8") as f:
             f.write(build_contrib_panel(theme, stats["weeks"], stats["date_start"], stats["date_end"]))
-    update_readme_telemetry()
+    update_readme_telemetry(stats)
     print("Generated v5 SVG badges and telemetry panels.")
 
 

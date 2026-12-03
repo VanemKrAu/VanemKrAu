@@ -62,6 +62,8 @@
     <img alt="近 20 周贡献方阵" src="./assets/contrib-dark.svg" width="680">
   </picture>
 </p>
+
+<p align="center"><sub>近 20 周贡献（2026-07-19 至 2026-12-03）· 每格代表 1 天，颜色越深当日贡献越多</sub></p>
 <!-- TELEMETRY:END -->
 
 <br>
