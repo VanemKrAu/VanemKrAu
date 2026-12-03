@@ -503,8 +503,7 @@ def update_readme_telemetry(stats: dict):
         "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/contrib-light.svg\">\n"
         "    <img alt=\"近 20 周贡献方阵\" src=\"./assets/contrib-dark.svg\" width=\"680\">\n"
         "  </picture>\n"
-        "</p>\n\n"
-        f"<p align=\"center\"><sub>近 20 周贡献（{stats['date_start']} 至 {stats['date_end']}）· 每格代表 1 天，颜色越深当日贡献越多</sub></p>\n"
+        "</p>\n"
         "<!-- TELEMETRY:END -->"
     )
 
