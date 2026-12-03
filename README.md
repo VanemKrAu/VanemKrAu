@@ -30,6 +30,14 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="技术栈徽标" src="./assets/stack-dark.svg" width="680">
+  </picture>
+</p>
+
 <!-- TELEMETRY:START -->
 <p align="center">
   <picture>
@@ -40,14 +48,10 @@
 </p>
 
 <p align="center">
-  **JavaScript** 59.6% · **HTML** 24.5% · **CSS** 7.3% · **Python** 3.4% · **C++** 2.2% · **Other** 3.0%
-</p>
-
-<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-bar-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/lang-bar-light.svg">
-    <img alt="语言占比" src="./assets/lang-bar-dark.svg" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/lang-light.svg">
+    <img alt="语言构成" src="./assets/lang-dark.svg" width="680">
   </picture>
 </p>
 
@@ -58,8 +62,6 @@
     <img alt="近 20 周贡献方阵" src="./assets/contrib-dark.svg" width="680">
   </picture>
 </p>
-
-<p align="center"><sub>近 20 周贡献方阵（2026-07-19 至 2026-12-03）</sub></p>
 <!-- TELEMETRY:END -->
 
 <br>

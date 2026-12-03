@@ -6,18 +6,14 @@
   </defs>
 
   <g clip-path="url(#hero-clip-dark)">
-    <!-- Left flat matte surface -->
     <rect x="0" y="0" width="416" height="300" fill="#161B22"/>
-    <!-- Right flat brand block -->
     <rect x="416" y="0" width="264" height="300" fill="#2F6BFF"/>
 
-    <!-- Left Typography & Flat Spec Pills -->
     <text x="34" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="58" font-weight="800" letter-spacing="-2.4" fill="#F0F6FC">VanemKrAu</text>
     <rect x="36" y="118" width="54" height="6" fill="#2F6BFF"/>
     <text x="34" y="164" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#F0F6FC">做自己能完全掌控的软件</text>
     <text x="34" y="198" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="500" fill="#9CA6B2">Web Telemetry · Image Forensics · Desktop</text>
 
-    <!-- Bottom flat tag pills inside Hero -->
     <g transform="translate(34, 228)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="600">
       <rect width="146" height="34" rx="8" fill="#222936"/>
       <text x="73" y="22.5" text-anchor="middle" fill="#F0F6FC">aceracercalc.top</text>
@@ -33,22 +29,16 @@
       </g>
     </g>
 
-    <!-- Right Rich Kinetic Flat Geometric Artwork (zero borders/shadows) -->
-    <!-- Background stepped diagonal planes -->
     <polygon points="416,220 680,150 680,300 416,300" fill="#2353CC"/>
     <polygon points="480,300 680,210 680,300" fill="#193B94"/>
 
-    <!-- Rotating flat Bauhaus geometric sectors -->
     <g transform="translate(548, 128)">
-      <!-- Outer flat disc -->
       <circle cx="0" cy="0" r="82" fill="#193B94"/>
-      <!-- Rotating quadrant wedges -->
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
         <path d="M0,0 L82,0 A82,82 0 0,1 0,82 Z" fill="#FFFFFF"/>
         <path d="M0,0 L-82,0 A82,82 0 0,1 0,-82 Z" fill="#2353CC"/>
       </g>
-      <!-- Inner counter-rotating ring cutout & core -->
       <circle cx="0" cy="0" r="44" fill="#2F6BFF"/>
       <g>
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
@@ -57,7 +47,6 @@
       <circle cx="0" cy="0" r="9" fill="#2F6BFF"/>
     </g>
 
-    <!-- Flat equalizer / velocity bars along lower right -->
     <g transform="translate(450, 236)" fill="#FFFFFF">
       <rect x="0" y="18" width="18" height="22" opacity="0.45"/>
       <rect x="26" y="8" width="18" height="32" opacity="0.7"/>

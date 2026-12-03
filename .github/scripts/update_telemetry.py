@@ -76,13 +76,15 @@ def main():
                 f.write(generate_assets.build_project_calc(theme, stats["calc_stars"]))
             with open(os.path.join(generate_assets.OUT_DIR, f"card-watermark-{theme}.svg"), "w", encoding="utf-8") as f:
                 f.write(generate_assets.build_project_watermark(theme, stats["wm_stars"]))
+            with open(os.path.join(generate_assets.OUT_DIR, f"stack-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_stack_badges(theme))
             with open(os.path.join(generate_assets.OUT_DIR, f"stats-{theme}.svg"), "w", encoding="utf-8") as f:
                 f.write(generate_assets.build_stats_strip(theme, stats))
-            with open(os.path.join(generate_assets.OUT_DIR, f"lang-bar-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_lang_bar(theme, stats["languages"]))
+            with open(os.path.join(generate_assets.OUT_DIR, f"lang-{theme}.svg"), "w", encoding="utf-8") as f:
+                f.write(generate_assets.build_lang_panel(theme, stats["languages"]))
             with open(os.path.join(generate_assets.OUT_DIR, f"contrib-{theme}.svg"), "w", encoding="utf-8") as f:
-                f.write(generate_assets.build_contrib_grid(theme, stats["weeks"]))
-        generate_assets.update_readme_telemetry(stats)
+                f.write(generate_assets.build_contrib_panel(theme, stats["weeks"], stats["date_start"], stats["date_end"]))
+        generate_assets.update_readme_telemetry()
     finally:
         if os.path.exists(tmp_json):
             os.remove(tmp_json)
