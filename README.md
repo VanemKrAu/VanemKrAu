@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="VanemKrAu — 做自己能完全掌控的软件" src="./assets/hero-dark.svg" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=3">
+    <img alt="VanemKrAu — 做自己能完全掌控的软件" src="./assets/hero-dark.svg?v=3" width="680">
   </picture>
 </p>
 
@@ -21,9 +21,9 @@
 <p align="center">
   <a href="https://github.com/VanemKrAu/Ace-Racer-Calc">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-calc-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-calc-light.svg">
-      <img alt="Ace-Racer-Calc — 《王牌竞速》双轨大招能量与芯片测算网站" src="./assets/card-calc-dark.svg" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-calc-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-calc-light.svg?v=3">
+      <img alt="Ace-Racer-Calc — 《王牌竞速》双轨大招能量与芯片测算网站" src="./assets/card-calc-dark.svg?v=3" width="680">
     </picture>
   </a>
 </p>
@@ -31,9 +31,9 @@
 <p align="center">
   <a href="https://github.com/VanemKrAu/blind-watermark-app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-watermark-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-watermark-light.svg">
-      <img alt="blind-watermark-app — 离线图片盲水印安卓端" src="./assets/card-watermark-dark.svg" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-watermark-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-watermark-light.svg?v=3">
+      <img alt="blind-watermark-app — 离线图片盲水印安卓端" src="./assets/card-watermark-dark.svg?v=3" width="680">
     </picture>
   </a>
 </p>
@@ -41,9 +41,9 @@
 <p align="center">
   <a href="https://github.com/VanemKrAu/photo-to-svg">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-photo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-photo-light.svg">
-      <img alt="photo-to-svg — 照片转纯 SVG 矢量插画与逐笔回放页" src="./assets/card-photo-dark.svg" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-photo-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-photo-light.svg?v=3">
+      <img alt="photo-to-svg — 照片转纯 SVG 矢量插画与逐笔回放页" src="./assets/card-photo-dark.svg?v=3" width="680">
     </picture>
   </a>
 </p>
@@ -51,9 +51,9 @@
 <p align="center">
   <a href="https://github.com/VanemKrAu/aihome-offline">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aihome-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-aihome-light.svg">
-      <img alt="aihome-offline — 100% 本地离线的极简浏览器起始页扩展" src="./assets/card-aihome-dark.svg" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aihome-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-aihome-light.svg?v=3">
+      <img alt="aihome-offline — 100% 本地离线的极简浏览器起始页扩展" src="./assets/card-aihome-dark.svg?v=3" width="680">
     </picture>
   </a>
 </p>
@@ -61,9 +61,9 @@
 <p align="center">
   <a href="https://github.com/VanemKrAu/robotic">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-robotic-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-robotic-light.svg">
-      <img alt="robotic — 封锁已知 Anthropic / Claude 源网段" src="./assets/card-robotic-dark.svg" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-robotic-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-robotic-light.svg?v=3">
+      <img alt="robotic — 封锁已知 Anthropic / Claude 源网段" src="./assets/card-robotic-dark.svg?v=3" width="680">
     </picture>
   </a>
 </p>
@@ -71,9 +71,9 @@
 <p align="center">
   <a href="https://github.com/VanemKrAu/wps-eye-comfort-x64">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-wps-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-wps-light.svg">
-      <img alt="wps-eye-comfort-x64 — WPS Office 12.x x64 深色与护眼控制器" src="./assets/card-wps-dark.svg" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-wps-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-wps-light.svg?v=3">
+      <img alt="wps-eye-comfort-x64 — WPS Office 12.x x64 深色与护眼控制器" src="./assets/card-wps-dark.svg?v=3" width="680">
     </picture>
   </a>
 </p>
@@ -82,34 +82,34 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img alt="技术栈徽标" src="./assets/stack-dark.svg" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=3">
+    <img alt="技术栈徽标" src="./assets/stack-dark.svg?v=3" width="680">
   </picture>
 </p>
 
 <!-- TELEMETRY:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-    <img alt="GitHub Stats" src="./assets/stats-dark.svg" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=3">
+    <img alt="GitHub Stats" src="./assets/stats-dark.svg?v=3" width="680">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/lang-light.svg">
-    <img alt="语言构成" src="./assets/lang-dark.svg" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/lang-light.svg?v=3">
+    <img alt="语言构成" src="./assets/lang-dark.svg?v=3" width="680">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg">
-    <img alt="近 20 周贡献方阵" src="./assets/contrib-dark.svg" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg?v=3">
+    <img alt="近 20 周贡献方阵" src="./assets/contrib-dark.svg?v=3" width="680">
   </picture>
 </p>
 <!-- TELEMETRY:END -->
