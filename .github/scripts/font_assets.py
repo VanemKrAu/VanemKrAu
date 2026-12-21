@@ -7,7 +7,7 @@ SC_BOLD_B64 = "AAEAAAAOAIAAAwBgR1BPUztBNHUAAJT4AAABTkdTVUIvMi4hAACWSAAAAE5PUy8ya
 
 FONT_DISPLAY = "'VKSpace', 'Space Grotesk', sans-serif"
 FONT_MONO = "'VKMono', 'JetBrains Mono', monospace"
-FONT_CJK = "'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif"
+FONT_CJK = "'VKSpace', 'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif"
 FONT_BODY = "'VKSpace', 'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif"
 
 

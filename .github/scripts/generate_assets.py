@@ -106,7 +106,7 @@ def build_hero(theme: str) -> str:
     <text x="34" y="96" font-family="{FONT_DISPLAY}" font-size="58" font-weight="700" letter-spacing="-2.2" fill="{t['ink']}">VanemKrAu</text>
     <rect x="36" y="118" width="54" height="6" fill="{t['brand']}"/>
     <text x="34" y="164" font-family="{FONT_SANS}" font-size="22" font-weight="600" fill="{t['ink']}">做自己能完全掌控的软件</text>
-    <text x="34" y="198" font-family="{FONT_SANS}" font-size="16.5" font-weight="500" fill="{t['ink_sub']}">Web Telemetry · Image Forensics · Desktop</text>
+    <text x="34" y="198" font-family="{FONT_MONO}" font-size="13.5" font-weight="700" fill="{t['ink_sub']}">Web Telemetry · Image Forensics · Desktop</text>
 
     <g transform="translate(34, 228)" font-family="{FONT_MONO}" font-size="13.5" font-weight="700">
       <rect width="146" height="34" rx="8" fill="{t['pill']}"/>
@@ -476,7 +476,7 @@ def build_contrib_panel(theme: str, weeks: list, date_start: str, date_end: str)
         legend.append(f'<rect x="{lx}" y="26" width="13" height="13" rx="3" fill="{t["heat"][lvl]}"/>')
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="332" viewBox="0 0 680 332" role="img" aria-label="20-week contribution matrix">
-  <defs>{font_assets.build_font_style(use_display=False, use_mono=True, use_cjk_reg=True, use_cjk_bold=True)}</defs>
+  <defs>{font_assets.build_font_style(use_display=True, use_mono=True, use_cjk_reg=True, use_cjk_bold=True)}</defs>
   <rect width="680" height="332" rx="14" fill="{t['surface']}"/>
   <text x="24" y="39" font-family="{FONT_SANS}" font-size="20" font-weight="700" fill="{t['ink']}">近 20 周贡献</text>
   <text x="162" y="39" font-family="{FONT_MONO}" font-size="13.5" font-weight="700" fill="{t['ink_sub']}">{esc(date_start)}<tspan font-family="{FONT_CJK}" font-weight="500"> 至 </tspan>{esc(date_end)}</text>

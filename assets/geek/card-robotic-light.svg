@@ -28,8 +28,8 @@
 
     <text x="218" y="54" font-family="'VKSpace', 'Space Grotesk', sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#14181F">robotic</text>
 
-    <text x="218" y="92" font-family="'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="500" fill="#14181F">封锁已知 Anthropic / Claude 源网段</text>
-    <text x="218" y="122" font-family="'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="16.5" font-weight="400" fill="#4E5764">ASN + 注册 / 爬虫 / 服务 IPv4 与 IPv6 清单</text>
+    <text x="218" y="92" font-family="'VKSpace', 'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="19" font-weight="500" fill="#14181F">封锁已知 Anthropic / Claude 源网段</text>
+    <text x="218" y="122" font-family="'VKSpace', 'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="16.5" font-weight="400" fill="#4E5764">ASN + 注册 / 爬虫 / 服务 IPv4 与 IPv6 清单</text>
 
     <g transform="translate(218, 148)" font-family="'VKMono', 'JetBrains Mono', monospace, 'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="13.5" font-weight="700">
       <rect width="140" height="38" rx="8" fill="#DC2626"/>

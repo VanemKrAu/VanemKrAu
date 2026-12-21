@@ -12,8 +12,8 @@
 
     <text x="34" y="96" font-family="'VKSpace', 'Space Grotesk', sans-serif" font-size="58" font-weight="700" letter-spacing="-2.2" fill="#F0F6FC">VanemKrAu</text>
     <rect x="36" y="118" width="54" height="6" fill="#2F6BFF"/>
-    <text x="34" y="164" font-family="'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#F0F6FC">做自己能完全掌控的软件</text>
-    <text x="34" y="198" font-family="'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="16.5" font-weight="500" fill="#9CA6B2">Web Telemetry · Image Forensics · Desktop</text>
+    <text x="34" y="164" font-family="'VKSpace', 'VKCJK', 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei UI', sans-serif" font-size="22" font-weight="600" fill="#F0F6FC">做自己能完全掌控的软件</text>
+    <text x="34" y="198" font-family="'VKMono', 'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#9CA6B2">Web Telemetry · Image Forensics · Desktop</text>
 
     <g transform="translate(34, 228)" font-family="'VKMono', 'JetBrains Mono', monospace" font-size="13.5" font-weight="700">
       <rect width="146" height="34" rx="8" fill="#222936"/>
