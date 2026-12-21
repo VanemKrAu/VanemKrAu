@@ -17,13 +17,14 @@ THEMES = {
         "ink": "#F0F6FC",
         "ink_sub": "#9CA6B2",
         "ink_muted": "#6E7681",
-        "brand": "#0D9488",
-        "brand_mid": "#0F766E",
-        "brand_alt": "#115E59",
+        "brand": "#2F6BFF",
+        "brand_mid": "#2353CC",
+        "brand_alt": "#193B94",
         "brand_ink": "#FFFFFF",
-        "calc": "#2F6BFF",
-        "calc_mid": "#2353CC",
-        "calc_alt": "#193B94",
+        "stat_main": "#0D9488",
+        "calc": "#7C3AED",
+        "calc_mid": "#4F46E5",
+        "calc_alt": "#2563EB",
         "wm": "#EA580C",
         "teal": "#38BDF8",
         "amber": "#FBBF24",
@@ -39,13 +40,14 @@ THEMES = {
         "ink": "#14181F",
         "ink_sub": "#4E5764",
         "ink_muted": "#6B7280",
-        "brand": "#0F766E",
-        "brand_mid": "#115E59",
-        "brand_alt": "#134E4A",
+        "brand": "#2558E6",
+        "brand_mid": "#1D47BF",
+        "brand_alt": "#153694",
         "brand_ink": "#FFFFFF",
-        "calc": "#2558E6",
-        "calc_mid": "#1D47BF",
-        "calc_alt": "#153694",
+        "stat_main": "#0F766E",
+        "calc": "#6D28D9",
+        "calc_mid": "#4338CA",
+        "calc_alt": "#1D4ED8",
         "wm": "#EA580C",
         "teal": "#0284C7",
         "amber": "#D97706",
@@ -160,13 +162,22 @@ def build_project_calc(theme: str, stars: int) -> str:
     <clipPath id="calc-left-{theme}">
       <rect x="0" y="0" width="188" height="212"/>
     </clipPath>
+    <linearGradient id="calc-grad-{theme}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{t['calc']}"/>
+      <stop offset="52%" stop-color="{t['calc_mid']}"/>
+      <stop offset="100%" stop-color="{t['calc_alt']}"/>
+    </linearGradient>
+    <linearGradient id="calc-btn-{theme}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t['calc']}"/>
+      <stop offset="100%" stop-color="{t['calc_alt']}"/>
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#calc-clip-{theme})">
     <g clip-path="url(#calc-left-{theme})">
-      <rect x="0" y="0" width="188" height="212" fill="{t['calc']}"/>
-      <polygon points="-20,212 96,0 148,0 32,212" fill="{t['calc_mid']}"/>
-      <polygon points="88,212 188,28 188,120 138,212" fill="{t['calc_alt']}"/>
+      <rect x="0" y="0" width="188" height="212" fill="url(#calc-grad-{theme})"/>
+      <polygon points="-20,212 96,0 148,0 32,212" fill="#FFFFFF" opacity="0.10"/>
+      <polygon points="88,212 188,28 188,120 138,212" fill="#000000" opacity="0.16"/>
 
       <g transform="translate(36, 62)" fill="{t['brand_ink']}">
         <polygon points="0,0 26,0 50,44 26,88 0,88 24,44"/>
@@ -194,7 +205,7 @@ def build_project_calc(theme: str, stars: int) -> str:
     <text x="218" y="122" font-family="{FONT_SANS}" font-size="17" font-weight="400" fill="{t['ink_sub']}">首发一大与无限循环并行 · 六种氮气与赋能模拟</text>
 
     <g transform="translate(218, 148)" font-family="{FONT_SANS}" font-size="16" font-weight="600">
-      <rect width="176" height="38" rx="8" fill="{t['calc']}"/>
+      <rect width="176" height="38" rx="8" fill="url(#calc-btn-{theme})"/>
       <text x="88" y="24.5" text-anchor="middle" fill="{t['brand_ink']}">aceracercalc.top</text>
 
       <g transform="translate(186, 0)">
@@ -352,7 +363,7 @@ def build_stack_badges(theme: str) -> str:
 def build_stats_strip(theme: str, stats: dict) -> str:
     t = THEMES[theme]
     tiles = [
-        ("年度贡献", f"{stats['total_contributions']:,}", True, t["brand"]),
+        ("年度贡献", f"{stats['total_contributions']:,}", True, t["stat_main"]),
         ("代码提交", f"{stats['commits_1y']:,}", False, t["teal"]),
         ("公开仓库", f"{stats['public_repos']}", False, t["amber"]),
         ("公开获星", f"{stats['total_stars']}", False, t["rose"]),
@@ -514,23 +525,23 @@ def update_readme_telemetry(stats: dict):
         "<!-- TELEMETRY:START -->\n"
         "<p align=\"center\">\n"
         "  <picture>\n"
-        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/stats-dark.svg\">\n"
-        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/stats-light.svg\">\n"
-        "    <img alt=\"GitHub Stats\" src=\"./assets/stats-dark.svg\" width=\"680\">\n"
+        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/stats-dark.svg?v=3\">\n"
+        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/stats-light.svg?v=3\">\n"
+        "    <img alt=\"GitHub Stats\" src=\"./assets/stats-dark.svg?v=3\" width=\"680\">\n"
         "  </picture>\n"
         "</p>\n\n"
         "<p align=\"center\">\n"
         "  <picture>\n"
-        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/lang-dark.svg\">\n"
-        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/lang-light.svg\">\n"
-        "    <img alt=\"语言构成\" src=\"./assets/lang-dark.svg\" width=\"680\">\n"
+        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/lang-dark.svg?v=3\">\n"
+        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/lang-light.svg?v=3\">\n"
+        "    <img alt=\"语言构成\" src=\"./assets/lang-dark.svg?v=3\" width=\"680\">\n"
         "  </picture>\n"
         "</p>\n\n"
         "<p align=\"center\">\n"
         "  <picture>\n"
-        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/contrib-dark.svg\">\n"
-        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/contrib-light.svg\">\n"
-        "    <img alt=\"近 20 周贡献方阵\" src=\"./assets/contrib-dark.svg\" width=\"680\">\n"
+        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/contrib-dark.svg?v=3\">\n"
+        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/contrib-light.svg?v=3\">\n"
+        "    <img alt=\"近 20 周贡献方阵\" src=\"./assets/contrib-dark.svg?v=3\" width=\"680\">\n"
         "  </picture>\n"
         "</p>\n"
         "<!-- TELEMETRY:END -->"
