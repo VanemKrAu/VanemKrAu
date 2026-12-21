@@ -7,10 +7,10 @@
 
   <g clip-path="url(#hero-clip-dark)">
     <rect x="0" y="0" width="416" height="300" fill="#161B22"/>
-    <rect x="416" y="0" width="264" height="300" fill="#2F6BFF"/>
+    <rect x="416" y="0" width="264" height="300" fill="#7C3AED"/>
 
     <text x="34" y="96" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.4" fill="#F0F6FC">VanemKrAu</text>
-    <rect x="36" y="118" width="54" height="6" fill="#2F6BFF"/>
+    <rect x="36" y="118" width="54" height="6" fill="#7C3AED"/>
     <text x="34" y="164" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#F0F6FC">做自己能完全掌控的软件</text>
     <text x="34" y="198" font-family="Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="500" fill="#9CA6B2">Web Telemetry · Image Forensics · Desktop</text>
 
@@ -24,27 +24,27 @@
       </g>
 
       <g transform="translate(278, 0)">
-        <rect width="74" height="34" rx="8" fill="#2F6BFF"/>
+        <rect width="74" height="34" rx="8" fill="#7C3AED"/>
         <text x="37" y="22.5" text-anchor="middle" fill="#FFFFFF">C++</text>
       </g>
     </g>
 
-    <polygon points="416,220 680,150 680,300 416,300" fill="#2353CC"/>
-    <polygon points="480,300 680,210 680,300" fill="#193B94"/>
+    <polygon points="416,220 680,150 680,300 416,300" fill="#5B21B6"/>
+    <polygon points="480,300 680,210 680,300" fill="#3B0764"/>
 
     <g transform="translate(548, 128)">
-      <circle cx="0" cy="0" r="82" fill="#193B94"/>
+      <circle cx="0" cy="0" r="82" fill="#3B0764"/>
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
         <path d="M0,0 L82,0 A82,82 0 0,1 0,82 Z" fill="#FFFFFF"/>
-        <path d="M0,0 L-82,0 A82,82 0 0,1 0,-82 Z" fill="#2353CC"/>
+        <path d="M0,0 L-82,0 A82,82 0 0,1 0,-82 Z" fill="#5B21B6"/>
       </g>
-      <circle cx="0" cy="0" r="44" fill="#2F6BFF"/>
+      <circle cx="0" cy="0" r="44" fill="#7C3AED"/>
       <g>
         <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
         <rect x="-18" y="-18" width="36" height="36" fill="#FFFFFF"/>
       </g>
-      <circle cx="0" cy="0" r="9" fill="#2F6BFF"/>
+      <circle cx="0" cy="0" r="9" fill="#7C3AED"/>
     </g>
 
     <g transform="translate(450, 236)" fill="#FFFFFF">
@@ -57,7 +57,7 @@
       <rect x="78" y="12" width="18" height="28" opacity="0.85"/>
       <rect x="104" y="22" width="18" height="18" opacity="0.5"/>
       <rect x="130" y="4" width="66" height="36" opacity="0.95"/>
-      <rect x="142" y="14" width="42" height="16" fill="#2F6BFF"/>
+      <rect x="142" y="14" width="42" height="16" fill="#7C3AED"/>
     </g>
   </g>
 </svg>
