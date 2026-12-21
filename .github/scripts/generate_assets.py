@@ -3,9 +3,11 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import font_assets
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-OUT_DIR = os.path.join(ROOT, "assets")
+OUT_DIR = os.path.join(ROOT, "assets", "geek")
 README_PATH = os.path.join(ROOT, "README.md")
 os.makedirs(OUT_DIR, exist_ok=True)
 
@@ -72,7 +74,10 @@ LANG_COLORS = {
     "Other": "#64748B",
 }
 
-FONT_SANS = "Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif"
+FONT_SANS = font_assets.FONT_CJK
+FONT_DISPLAY = font_assets.FONT_DISPLAY
+FONT_MONO = font_assets.FONT_MONO
+FONT_CJK = font_assets.FONT_CJK
 
 
 def esc(s: str) -> str:
@@ -88,6 +93,7 @@ def build_hero(theme: str) -> str:
     t = THEMES[theme]
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" aria-label="VanemKrAu">
   <defs>
+    {font_assets.build_font_style()}
     <clipPath id="hero-clip-{theme}">
       <rect width="680" height="300" rx="16"/>
     </clipPath>
@@ -97,12 +103,12 @@ def build_hero(theme: str) -> str:
     <rect x="0" y="0" width="416" height="300" fill="{t['surface']}"/>
     <rect x="416" y="0" width="264" height="300" fill="{t['brand']}"/>
 
-    <text x="34" y="96" font-family="{FONT_SANS}" font-size="58" font-weight="800" letter-spacing="-2.4" fill="{t['ink']}">VanemKrAu</text>
+    <text x="34" y="96" font-family="{FONT_DISPLAY}" font-size="58" font-weight="700" letter-spacing="-2.2" fill="{t['ink']}">VanemKrAu</text>
     <rect x="36" y="118" width="54" height="6" fill="{t['brand']}"/>
     <text x="34" y="164" font-family="{FONT_SANS}" font-size="22" font-weight="600" fill="{t['ink']}">做自己能完全掌控的软件</text>
     <text x="34" y="198" font-family="{FONT_SANS}" font-size="16.5" font-weight="500" fill="{t['ink_sub']}">Web Telemetry · Image Forensics · Desktop</text>
 
-    <g transform="translate(34, 228)" font-family="{FONT_SANS}" font-size="14.5" font-weight="600">
+    <g transform="translate(34, 228)" font-family="{FONT_MONO}" font-size="13.5" font-weight="700">
       <rect width="146" height="34" rx="8" fill="{t['pill']}"/>
       <text x="73" y="22.5" text-anchor="middle" fill="{t['ink']}">aceracercalc.top</text>
 
@@ -156,6 +162,7 @@ def build_project_calc(theme: str, stars: int) -> str:
     t = THEMES[theme]
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="212" viewBox="0 0 680 212" role="img" aria-label="Ace-Racer-Calc">
   <defs>
+    {font_assets.build_font_style()}
     <clipPath id="calc-clip-{theme}">
       <rect width="680" height="212" rx="14"/>
     </clipPath>
@@ -190,21 +197,21 @@ def build_project_calc(theme: str, stars: int) -> str:
       </g>
 
       <rect x="20" y="20" width="54" height="24" rx="6" fill="{t['calc_alt']}"/>
-      <text x="47" y="36" text-anchor="middle" font-family="{FONT_SANS}" font-size="12" font-weight="700" fill="{t['brand_ink']}">WEB</text>
+      <text x="47" y="36" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{t['brand_ink']}">WEB</text>
     </g>
 
     <rect x="188" y="0" width="492" height="212" fill="{t['surface']}"/>
 
-    <text x="218" y="54" font-family="{FONT_SANS}" font-size="32" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">Ace-Racer-Calc</text>
+    <text x="218" y="54" font-family="{FONT_DISPLAY}" font-size="32" font-weight="700" letter-spacing="-0.9" fill="{t['ink']}">Ace-Racer-Calc</text>
     <g transform="translate(588, 28)">
       <rect width="66" height="32" rx="8" fill="{t['pill']}"/>
-      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{t['calc']}">★ {stars}</text>
+      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="14.5" font-weight="700" fill="{t['calc']}">★ {stars}</text>
     </g>
 
     <text x="218" y="92" font-family="{FONT_SANS}" font-size="19.5" font-weight="500" fill="{t['ink']}">《王牌竞速》双轨大招能量与芯片测算网站</text>
     <text x="218" y="122" font-family="{FONT_SANS}" font-size="17" font-weight="400" fill="{t['ink_sub']}">首发一大与无限循环并行 · 六种氮气与赋能模拟</text>
 
-    <g transform="translate(218, 148)" font-family="{FONT_SANS}" font-size="16" font-weight="600">
+    <g transform="translate(218, 148)" font-family="{FONT_MONO}" font-size="14" font-weight="700">
       <rect width="176" height="38" rx="8" fill="url(#calc-btn-{theme})"/>
       <text x="88" y="24.5" text-anchor="middle" fill="{t['brand_ink']}">aceracercalc.top</text>
 
@@ -259,6 +266,7 @@ def build_project_watermark(theme: str, stars: int) -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="212" viewBox="0 0 680 212" role="img" aria-label="blind-watermark-app">
   <defs>
+    {font_assets.build_font_style()}
     <clipPath id="wm-clip-{theme}">
       <rect width="680" height="212" rx="14"/>
     </clipPath>
@@ -269,20 +277,20 @@ def build_project_watermark(theme: str, stars: int) -> str:
     <polygon points="128,0 188,0 188,60" fill="{t['wm']}" opacity="0.25"/>
     {''.join(cells)}
     <rect x="20" y="20" width="76" height="24" rx="6" fill="#FFFFFF" opacity="0.12"/>
-    <text x="58" y="36" text-anchor="middle" font-family="{FONT_SANS}" font-size="12" font-weight="700" fill="#FFFFFF">ANDROID</text>
+    <text x="58" y="36" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="#FFFFFF">ANDROID</text>
 
     <rect x="188" y="0" width="492" height="212" fill="{t['surface']}"/>
 
-    <text x="218" y="54" font-family="{FONT_SANS}" font-size="32" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">blind-watermark-app</text>
+    <text x="218" y="54" font-family="{FONT_DISPLAY}" font-size="30" font-weight="700" letter-spacing="-0.8" fill="{t['ink']}">blind-watermark-app</text>
     <g transform="translate(588, 28)">
       <rect width="66" height="32" rx="8" fill="{t['pill']}"/>
-      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{t['wm']}">★ {stars}</text>
+      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="14.5" font-weight="700" fill="{t['wm']}">★ {stars}</text>
     </g>
 
     <text x="218" y="92" font-family="{FONT_SANS}" font-size="19.5" font-weight="500" fill="{t['ink']}">离线图片盲水印安卓端 · 免原图即可精准提取</text>
     <text x="218" y="122" font-family="{FONT_SANS}" font-size="17" font-weight="400" fill="{t['ink_sub']}">DWT-DCT-SVD + WAM 双引擎 · 零参数自动识别</text>
 
-    <g transform="translate(218, 148)" font-family="{FONT_SANS}" font-size="16" font-weight="600">
+    <g transform="translate(218, 148)" font-family="{FONT_MONO}" font-size="13.5" font-weight="700">
       <rect width="144" height="38" rx="8" fill="{t['wm']}"/>
       <text x="72" y="24.5" text-anchor="middle" fill="{t['brand_ink']}">DWT + WAM</text>
 
@@ -350,11 +358,12 @@ def build_stack_badges(theme: str) -> str:
             f'<path d="{d}" fill="{icon_fg}"/>'
             f'</g>'
             f'</g>'
-            f'<text x="50" y="34" font-family="{FONT_SANS}" font-size="17" font-weight="700" fill="{t["ink"]}">{esc(label)}</text>'
+            f'<text x="50" y="34" font-family="{FONT_DISPLAY}" font-size="16.5" font-weight="700" fill="{t["ink"]}">{esc(label)}</text>'
             f'</g>'
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="124" viewBox="0 0 680 124" role="img" aria-label="Tech Stack Badges">
+  <defs>{font_assets.build_font_style(use_display=True, use_mono=False, use_cjk_reg=False, use_cjk_bold=False)}</defs>
   {''.join(tiles)}
 </svg>
 '''
@@ -381,10 +390,11 @@ def build_stats_strip(theme: str, stats: dict) -> str:
             f'<g transform="translate({x}, 0)">'
             f'<rect width="{w}" height="118" rx="12" fill="{bg}"/>{bar}'
             f'<text x="18" y="38" font-family="{FONT_SANS}" font-size="20" font-weight="600" fill="{lbl_col}" opacity="{lbl_op}">{esc(label)}</text>'
-            f'<text x="18" y="90" font-family="{FONT_SANS}" font-size="38" font-weight="800" letter-spacing="-1" fill="{num_col}">{esc(val)}</text>'
+            f'<text x="18" y="88" font-family="{FONT_MONO}" font-size="33" font-weight="700" letter-spacing="-1.2" fill="{num_col}">{esc(val)}</text>'
             f'</g>'
         )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="118" viewBox="0 0 680 118" role="img" aria-label="GitHub Stats">
+  <defs>{font_assets.build_font_style(use_display=False, use_mono=True, use_cjk_reg=False, use_cjk_bold=True)}</defs>
   {''.join(blocks)}
 </svg>
 '''
@@ -419,12 +429,13 @@ def build_lang_panel(theme: str, langs: list) -> str:
         badges.append(
             f'<g transform="translate({bx}, {by})">'
             f'<rect x="0" y="0" width="14" height="14" rx="4" fill="{col}"/>'
-            f'<text x="22" y="13" font-family="{FONT_SANS}" font-size="17" font-weight="700" fill="{t["ink"]}">'
-            f'{esc(name)} <tspan font-weight="500" fill="{t["ink_sub"]}">{pct:.1f}%</tspan></text>'
+            f'<text x="22" y="13" font-family="{FONT_DISPLAY}" font-size="16" font-weight="700" fill="{t["ink"]}">'
+            f'{esc(name)} <tspan font-family="{FONT_MONO}" font-size="14" font-weight="700" fill="{t["ink_sub"]}">{pct:.1f}%</tspan></text>'
             f'</g>'
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="156" viewBox="0 0 680 156" role="img" aria-label="Language distribution">
+  <defs>{font_assets.build_font_style()}</defs>
   <rect width="680" height="156" rx="14" fill="{t['surface']}"/>
   <text x="24" y="38" font-family="{FONT_SANS}" font-size="19" font-weight="700" fill="{t['ink']}">语言构成</text>
   <text x="656" y="38" text-anchor="end" font-family="{FONT_SANS}" font-size="15" font-weight="500" fill="{t['ink_muted']}">公开原创仓库</text>
@@ -465,9 +476,10 @@ def build_contrib_panel(theme: str, weeks: list, date_start: str, date_end: str)
         legend.append(f'<rect x="{lx}" y="26" width="13" height="13" rx="3" fill="{t["heat"][lvl]}"/>')
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="332" viewBox="0 0 680 332" role="img" aria-label="20-week contribution matrix">
+  <defs>{font_assets.build_font_style(use_display=False, use_mono=True, use_cjk_reg=True, use_cjk_bold=True)}</defs>
   <rect width="680" height="332" rx="14" fill="{t['surface']}"/>
   <text x="24" y="39" font-family="{FONT_SANS}" font-size="20" font-weight="700" fill="{t['ink']}">近 20 周贡献</text>
-  <text x="162" y="39" font-family="{FONT_SANS}" font-size="15.5" font-weight="500" fill="{t['ink_sub']}">{esc(date_start)} 至 {esc(date_end)}</text>
+  <text x="162" y="39" font-family="{FONT_MONO}" font-size="13.5" font-weight="700" fill="{t['ink_sub']}">{esc(date_start)}<tspan font-family="{FONT_CJK}" font-weight="500"> 至 </tspan>{esc(date_end)}</text>
   <text x="538" y="37" text-anchor="end" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['ink_sub']}">少</text>
   {''.join(legend)}
   <text x="656" y="37" text-anchor="end" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['ink_sub']}">多</text>
@@ -525,23 +537,23 @@ def update_readme_telemetry(stats: dict):
         "<!-- TELEMETRY:START -->\n"
         "<p align=\"center\">\n"
         "  <picture>\n"
-        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/stats-dark.svg?v=5\">\n"
-        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/stats-light.svg?v=5\">\n"
-        "    <img alt=\"GitHub Stats\" src=\"./assets/stats-dark.svg?v=5\" width=\"680\">\n"
+        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/geek/stats-dark.svg\">\n"
+        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/geek/stats-light.svg\">\n"
+        "    <img alt=\"GitHub Stats\" src=\"./assets/geek/stats-dark.svg\" width=\"680\">\n"
         "  </picture>\n"
         "</p>\n\n"
         "<p align=\"center\">\n"
         "  <picture>\n"
-        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/lang-dark.svg?v=5\">\n"
-        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/lang-light.svg?v=5\">\n"
-        "    <img alt=\"语言构成\" src=\"./assets/lang-dark.svg?v=5\" width=\"680\">\n"
+        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/geek/lang-dark.svg\">\n"
+        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/geek/lang-light.svg\">\n"
+        "    <img alt=\"语言构成\" src=\"./assets/geek/lang-dark.svg\" width=\"680\">\n"
         "  </picture>\n"
         "</p>\n\n"
         "<p align=\"center\">\n"
         "  <picture>\n"
-        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/contrib-dark.svg?v=5\">\n"
-        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/contrib-light.svg?v=5\">\n"
-        "    <img alt=\"近 20 周贡献方阵\" src=\"./assets/contrib-dark.svg?v=5\" width=\"680\">\n"
+        "    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/geek/contrib-dark.svg\">\n"
+        "    <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/geek/contrib-light.svg\">\n"
+        "    <img alt=\"近 20 周贡献方阵\" src=\"./assets/geek/contrib-dark.svg\" width=\"680\">\n"
         "  </picture>\n"
         "</p>\n"
         "<!-- TELEMETRY:END -->"
