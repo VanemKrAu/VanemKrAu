@@ -7,19 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/delip/declauded">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large-light.svg">
-      <img src="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large.svg" alt="declauded" height="28">
-    </picture>
-  </a>
-  <a href="https://github.com/VanemKrAu/robotic">
-    <img src="https://img.shields.io/badge/Policy-No_Anthropic_%C2%B7_No_Claude-dc2626?style=for-the-badge&labelColor=24292f" alt="No Anthropic · No Claude" height="28">
-  </a>
-  <a href="https://github.com/the-shop/mitnc">
-    <img src="https://img.shields.io/badge/License-MITNC--1.0_%2F_AGPLNC--1.0-475569?style=for-the-badge&labelColor=24292f" alt="MITNC-1.0 / AGPLNC-1.0" height="28">
-  </a>
+  <a href="https://github.com/delip/declauded"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large-light.svg"><img src="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large.svg" alt="declauded" height="28"></picture></a>&nbsp;
+  <a href="https://github.com/VanemKrAu/robotic"><img src="https://img.shields.io/badge/Policy-No_Anthropic_%C2%B7_No_Claude-dc2626?style=for-the-badge&labelColor=24292f" alt="No Anthropic · No Claude" height="28"></a>&nbsp;
+  <a href="https://github.com/the-shop/mitnc"><img src="https://img.shields.io/badge/License-MITNC--1.0_%2F_AGPLNC--1.0-475569?style=for-the-badge&labelColor=24292f" alt="MITNC-1.0 / AGPLNC-1.0" height="28"></a>
 </p>
 
 <p align="center">
