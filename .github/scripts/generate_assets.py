@@ -17,13 +17,20 @@ THEMES = {
         "ink": "#F0F6FC",
         "ink_sub": "#9CA6B2",
         "ink_muted": "#6E7681",
-        "brand": "#2F6BFF",
-        "brand_mid": "#2353CC",
-        "brand_alt": "#193B94",
+        "brand": "#7C3AED",
+        "brand_mid": "#5B21B6",
+        "brand_alt": "#3B0764",
         "brand_ink": "#FFFFFF",
+        "calc": "#2F6BFF",
+        "calc_mid": "#2353CC",
+        "calc_alt": "#193B94",
+        "wm": "#8B5CF6",
+        "teal": "#2DD4BF",
+        "amber": "#FBBF24",
+        "rose": "#FB7185",
         "pill": "#222936",
-        "heat": ["#1E2530", "#1B2E59", "#244799", "#2A5AD4", "#2F6BFF"],
-        "lang": ["#2F6BFF", "#E6EDF3", "#8B949E", "#586069", "#3B434E", "#2C333D"],
+        "heat": ["#1E2530", "#3B1D6E", "#5B21B6", "#7C3AED", "#C084FC"],
+        "lang": ["#EA580C", "#EAB308", "#3B82F6", "#14B8A6", "#8B5CF6", "#EC4899"],
     },
     "light": {
         "surface": "#F3F5F8",
@@ -32,14 +39,35 @@ THEMES = {
         "ink": "#14181F",
         "ink_sub": "#4E5764",
         "ink_muted": "#6B7280",
-        "brand": "#2558E6",
-        "brand_mid": "#1D47BF",
-        "brand_alt": "#153694",
+        "brand": "#6D28D9",
+        "brand_mid": "#5B21B6",
+        "brand_alt": "#4C1D95",
         "brand_ink": "#FFFFFF",
+        "calc": "#2558E6",
+        "calc_mid": "#1D47BF",
+        "calc_alt": "#153694",
+        "wm": "#7C3AED",
+        "teal": "#0D9488",
+        "amber": "#D97706",
+        "rose": "#E11D48",
         "pill": "#E2E7F0",
-        "heat": ["#E2E6ED", "#C3D4FC", "#8AA8F8", "#507BF0", "#2558E6"],
-        "lang": ["#2558E6", "#14181F", "#64748B", "#94A3B8", "#CBD5E1", "#D8DEE6"],
+        "heat": ["#E2E6ED", "#DDD6FE", "#A78BFA", "#7C3AED", "#5B21B6"],
+        "lang": ["#EA580C", "#CA8A04", "#2563EB", "#0D9488", "#7C3AED", "#DB2777"],
     },
+}
+
+LANG_COLORS = {
+    "HTML": "#EA580C",
+    "JavaScript": "#EAB308",
+    "TypeScript": "#3B82F6",
+    "Python": "#3B82F6",
+    "Dart": "#14B8A6",
+    "C++": "#8B5CF6",
+    "C": "#6366F1",
+    "CSS": "#EC4899",
+    "Rust": "#D97706",
+    "Shell": "#10B981",
+    "Other": "#64748B",
 }
 
 FONT_SANS = "Inter, system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif"
@@ -136,9 +164,9 @@ def build_project_calc(theme: str, stars: int) -> str:
 
   <g clip-path="url(#calc-clip-{theme})">
     <g clip-path="url(#calc-left-{theme})">
-      <rect x="0" y="0" width="188" height="212" fill="{t['brand']}"/>
-      <polygon points="-20,212 96,0 148,0 32,212" fill="{t['brand_mid']}"/>
-      <polygon points="88,212 188,28 188,120 138,212" fill="{t['brand_alt']}"/>
+      <rect x="0" y="0" width="188" height="212" fill="{t['calc']}"/>
+      <polygon points="-20,212 96,0 148,0 32,212" fill="{t['calc_mid']}"/>
+      <polygon points="88,212 188,28 188,120 138,212" fill="{t['calc_alt']}"/>
 
       <g transform="translate(36, 62)" fill="{t['brand_ink']}">
         <polygon points="0,0 26,0 50,44 26,88 0,88 24,44"/>
@@ -150,7 +178,7 @@ def build_project_calc(theme: str, stars: int) -> str:
         </polygon>
       </g>
 
-      <rect x="20" y="20" width="54" height="24" rx="6" fill="{t['brand_alt']}"/>
+      <rect x="20" y="20" width="54" height="24" rx="6" fill="{t['calc_alt']}"/>
       <text x="47" y="36" text-anchor="middle" font-family="{FONT_SANS}" font-size="12" font-weight="700" fill="{t['brand_ink']}">WEB</text>
     </g>
 
@@ -159,14 +187,14 @@ def build_project_calc(theme: str, stars: int) -> str:
     <text x="218" y="54" font-family="{FONT_SANS}" font-size="32" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">Ace-Racer-Calc</text>
     <g transform="translate(588, 28)">
       <rect width="66" height="32" rx="8" fill="{t['pill']}"/>
-      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{t['brand']}">★ {stars}</text>
+      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{t['calc']}">★ {stars}</text>
     </g>
 
     <text x="218" y="92" font-family="{FONT_SANS}" font-size="19.5" font-weight="500" fill="{t['ink']}">《王牌竞速》双轨大招能量与芯片测算网站</text>
     <text x="218" y="122" font-family="{FONT_SANS}" font-size="17" font-weight="400" fill="{t['ink_sub']}">首发一大与无限循环并行 · 六种氮气与赋能模拟</text>
 
     <g transform="translate(218, 148)" font-family="{FONT_SANS}" font-size="16" font-weight="600">
-      <rect width="176" height="38" rx="8" fill="{t['brand']}"/>
+      <rect width="176" height="38" rx="8" fill="{t['calc']}"/>
       <text x="88" y="24.5" text-anchor="middle" fill="{t['brand_ink']}">aceracercalc.top</text>
 
       <g transform="translate(186, 0)">
@@ -177,9 +205,9 @@ def build_project_calc(theme: str, stars: int) -> str:
       <g transform="translate(362, 6)">
         <rect x="0" y="18" width="10" height="10" rx="2" fill="{t['pill']}"/>
         <rect x="14" y="14" width="10" height="14" rx="2" fill="{t['pill']}"/>
-        <rect x="28" y="9" width="10" height="19" rx="2" fill="{t['brand']}" opacity="0.55"/>
-        <rect x="42" y="4" width="10" height="24" rx="2" fill="{t['brand']}" opacity="0.8"/>
-        <rect x="56" y="0" width="10" height="28" rx="2" fill="{t['brand']}"/>
+        <rect x="28" y="9" width="10" height="19" rx="2" fill="{t['calc']}" opacity="0.55"/>
+        <rect x="42" y="4" width="10" height="24" rx="2" fill="{t['calc']}" opacity="0.8"/>
+        <rect x="56" y="0" width="10" height="28" rx="2" fill="{t['calc']}"/>
       </g>
     </g>
   </g>
@@ -204,7 +232,7 @@ def build_project_watermark(theme: str, stars: int) -> str:
             cx = 30 + c * 26
             cy = 56 + r * 26
             if v == 2:
-                col, op = t["brand"], "1"
+                col, op = t["wm"], "1"
             elif v == 3:
                 col, op = "#FFFFFF", "0.95"
             elif v == 1:
@@ -227,7 +255,7 @@ def build_project_watermark(theme: str, stars: int) -> str:
 
   <g clip-path="url(#wm-clip-{theme})">
     <rect x="0" y="0" width="188" height="212" fill="{left_bg}"/>
-    <polygon points="128,0 188,0 188,60" fill="{t['brand']}" opacity="0.25"/>
+    <polygon points="128,0 188,0 188,60" fill="{t['wm']}" opacity="0.25"/>
     {''.join(cells)}
     <rect x="20" y="20" width="76" height="24" rx="6" fill="#FFFFFF" opacity="0.12"/>
     <text x="58" y="36" text-anchor="middle" font-family="{FONT_SANS}" font-size="12" font-weight="700" fill="#FFFFFF">ANDROID</text>
@@ -237,14 +265,14 @@ def build_project_watermark(theme: str, stars: int) -> str:
     <text x="218" y="54" font-family="{FONT_SANS}" font-size="32" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">blind-watermark-app</text>
     <g transform="translate(588, 28)">
       <rect width="66" height="32" rx="8" fill="{t['pill']}"/>
-      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{t['brand']}">★ {stars}</text>
+      <text x="33" y="21.5" text-anchor="middle" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{t['wm']}">★ {stars}</text>
     </g>
 
     <text x="218" y="92" font-family="{FONT_SANS}" font-size="19.5" font-weight="500" fill="{t['ink']}">离线图片盲水印安卓端 · 免原图即可精准提取</text>
     <text x="218" y="122" font-family="{FONT_SANS}" font-size="17" font-weight="400" fill="{t['ink_sub']}">DWT-DCT-SVD + WAM 双引擎 · 零参数自动识别</text>
 
     <g transform="translate(218, 148)" font-family="{FONT_SANS}" font-size="16" font-weight="600">
-      <rect width="144" height="38" rx="8" fill="{t['brand']}"/>
+      <rect width="144" height="38" rx="8" fill="{t['wm']}"/>
       <text x="72" y="24.5" text-anchor="middle" fill="{t['brand_ink']}">DWT + WAM</text>
 
       <g transform="translate(154, 0)">
@@ -253,10 +281,10 @@ def build_project_watermark(theme: str, stars: int) -> str:
       </g>
 
       <g transform="translate(396, 5)">
-        <rect x="0" y="0" width="12" height="12" rx="2" fill="{t['brand']}"/>
+        <rect x="0" y="0" width="12" height="12" rx="2" fill="{t['wm']}"/>
         <rect x="16" y="0" width="12" height="12" rx="2" fill="{t['pill']}"/>
         <rect x="0" y="16" width="12" height="12" rx="2" fill="{t['pill']}"/>
-        <rect x="16" y="16" width="12" height="12" rx="2" fill="{t['brand']}" opacity="0.6"/>
+        <rect x="16" y="16" width="12" height="12" rx="2" fill="{t['wm']}" opacity="0.6"/>
       </g>
     </g>
   </g>
@@ -283,14 +311,14 @@ def build_stack_badges(theme: str) -> str:
     """
     t = THEMES[theme]
     items = [
-        ("JavaScript", t["brand"], t["brand_ink"]),
-        ("HTML5", t["pill"], t["ink"]),
-        ("Flutter", t["brand"], t["brand_ink"]),
-        ("Dart", t["pill"], t["ink"]),
-        ("C++20", t["pill"], t["ink"]),
-        ("Python", t["brand"], t["brand_ink"]),
-        ("WebGPU", t["pill"], t["ink"]),
-        ("FFmpeg", t["pill"], t["brand"]),
+        ("JavaScript", "#EAB308", "#111827"),
+        ("HTML5", "#EA580C", "#FFFFFF"),
+        ("Flutter", "#0284C7", "#FFFFFF"),
+        ("Dart", "#0891B2", "#FFFFFF"),
+        ("C++20", "#7C3AED", "#FFFFFF"),
+        ("Python", "#2563EB", "#FFFFFF"),
+        ("WebGPU", "#C026D3", "#FFFFFF"),
+        ("FFmpeg", "#16A34A", "#FFFFFF"),
     ]
 
     w, h, gap = 161, 56, 12
@@ -324,22 +352,23 @@ def build_stack_badges(theme: str) -> str:
 def build_stats_strip(theme: str, stats: dict) -> str:
     t = THEMES[theme]
     tiles = [
-        ("年度贡献", f"{stats['total_contributions']:,}", True),
-        ("代码提交", f"{stats['commits_1y']:,}", False),
-        ("公开仓库", f"{stats['public_repos']}", False),
-        ("公开获星", f"{stats['total_stars']}", False),
+        ("年度贡献", f"{stats['total_contributions']:,}", True, t["brand"]),
+        ("代码提交", f"{stats['commits_1y']:,}", False, t["teal"]),
+        ("公开仓库", f"{stats['public_repos']}", False, t["amber"]),
+        ("公开获星", f"{stats['total_stars']}", False, t["rose"]),
     ]
     w, gap = 161, 12
     blocks = []
-    for i, (label, val, hi) in enumerate(tiles):
+    for i, (label, val, hi, accent) in enumerate(tiles):
         x = i * (w + gap)
-        bg = t["brand"] if hi else t["surface"]
-        num_col = t["brand_ink"] if hi else t["ink"]
+        bg = accent if hi else t["surface"]
+        num_col = t["brand_ink"] if hi else accent
         lbl_col = t["brand_ink"] if hi else t["ink_sub"]
-        lbl_op = "0.9" if hi else "1"
+        lbl_op = "0.92" if hi else "1"
+        bar = "" if hi else f'<rect x="18" y="0" width="44" height="4" rx="2" fill="{accent}"/>'
         blocks.append(
             f'<g transform="translate({x}, 0)">'
-            f'<rect width="{w}" height="118" rx="12" fill="{bg}"/>'
+            f'<rect width="{w}" height="118" rx="12" fill="{bg}"/>{bar}'
             f'<text x="18" y="38" font-family="{FONT_SANS}" font-size="20" font-weight="600" fill="{lbl_col}" opacity="{lbl_op}">{esc(label)}</text>'
             f'<text x="18" y="90" font-family="{FONT_SANS}" font-size="38" font-weight="800" letter-spacing="-1" fill="{num_col}">{esc(val)}</text>'
             f'</g>'
@@ -369,7 +398,7 @@ def build_lang_panel(theme: str, langs: list) -> str:
         w = max(8.0, frac * usable)
         if idx == len(langs) - 1:
             w = max(4.0, (bar_x + bar_w) - cur_x)
-        col = t["lang"][min(idx, len(t["lang"]) - 1)]
+        col = LANG_COLORS.get(name, t["lang"][min(idx, len(t["lang"]) - 1)])
         rects.append(f'<rect x="{cur_x:.1f}" y="{bar_y}" width="{w:.1f}" height="12" rx="3" fill="{col}"/>')
         cur_x += w + gap
 
